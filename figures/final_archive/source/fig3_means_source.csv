@@ -1,0 +1,5 @@
+metric,comparison,mixed,newly_observed_only,author_years
+publication_count,direct,1.3574269005847954,1.0945652173913043,6115
+publication_count,standardized,1.3434736155911269,1.1071984182829808,6115
+harmonic_credit,direct,0.10348358928551533,0.10569248790164013,6115
+harmonic_credit,standardized,0.10718870430241785,0.09093069706071946,6115

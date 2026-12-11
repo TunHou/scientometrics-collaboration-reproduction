@@ -1,0 +1,2 @@
+# Preserve packaged bytes across Windows and POSIX checkouts.
+* -text

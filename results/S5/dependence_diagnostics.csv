@@ -1,0 +1,13 @@
+﻿scope,metric,value,denominator,unit
+all,repeated_authors,4187.0,26781.0,authors
+all,author_years_from_repeated_authors,10457.0,33051.0,author-years
+all,multi_author_publications,3796.0,3945.0,publications
+RQ2,publications_in_both_groups,562.0,1911.0,publications represented in eligible scope
+RQ3_same_year,publications_in_both_groups,340.0,3945.0,publications represented in eligible scope
+RQ3_within_1_year,publications_in_both_groups,342.0,3945.0,publications represented in eligible scope
+all,largest_component_authors,18369.0,26781.0,authors
+all,inverse_squared_size_shares_authors,2.124932370216982,,size concentration diagnostic; NOT effective independent N
+all,largest_component_papers,2497.0,3945.0,papers
+all,inverse_squared_size_shares_papers,2.495138551872842,,size concentration diagnostic; NOT effective independent N
+all,largest_component_author_years,24260.0,33051.0,author_years
+all,inverse_squared_size_shares_author_years,1.8556362307705718,,size concentration diagnostic; NOT effective independent N

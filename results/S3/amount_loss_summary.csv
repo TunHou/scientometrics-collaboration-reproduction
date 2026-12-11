@@ -1,0 +1,3 @@
+window,excluded_publication_project_year_rows,excluded_project_years,affected_projects,affected_pairs,affected_publications,affected_author_publication_pairs,affected_author_years,new_publications,new_author_years,changed_unique_authors,author_year_denominator,new_author_year_fraction,publication_denominator,new_publication_fraction
+same_year,4,4,4,4,2,27,27,0,0,0,33051,0.0,3945,0.0
+within_1_year,8,8,4,4,2,27,27,0,0,0,33051,0.0,3945,0.0

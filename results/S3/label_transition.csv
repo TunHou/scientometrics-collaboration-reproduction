@@ -1,0 +1,17 @@
+formal,diagnostic,count,denominator,fraction,unit,window
+0,0,3600,3945,0.9125475285171103,publication,same_year
+0,1,0,3945,0.0,publication,same_year
+1,0,0,3945,0.0,publication,same_year
+1,1,345,3945,0.08745247148288973,publication,same_year
+0,0,28562,33051,0.8641796012223534,author_year,same_year
+0,1,0,33051,0.0,author_year,same_year
+1,0,0,33051,0.0,author_year,same_year
+1,1,4489,33051,0.13582039877764668,author_year,same_year
+0,0,3588,3945,0.9095057034220533,publication,within_1_year
+0,1,0,3945,0.0,publication,within_1_year
+1,0,0,3945,0.0,publication,within_1_year
+1,1,357,3945,0.09049429657794676,publication,within_1_year
+0,0,28472,33051,0.8614565368672658,author_year,within_1_year
+0,1,0,33051,0.0,author_year,within_1_year
+1,0,0,33051,0.0,author_year,within_1_year
+1,1,4579,33051,0.13854346313273425,author_year,within_1_year

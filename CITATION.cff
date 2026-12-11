@@ -1,0 +1,4 @@
+# Provisional metadata. The required authors field awaits confirmed manuscript authorship.
+cff-version: 1.2.0
+message: "Please cite the manuscript and identify the Git commit used."
+title: "Counting rules and comparison populations in collaboration comparisons: evidence from cancer immunotherapy research"

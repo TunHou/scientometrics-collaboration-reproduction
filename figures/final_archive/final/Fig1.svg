@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="712.08pt" height="424.8pt" viewBox="0 0 712.08 424.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-13T14:52:23.894096</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.8 
+L 712.08 424.8 
+L 712.08 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36.27 90.306 
+L 306.45 90.306 
+Q 312.606 90.306 312.606 84.15 
+L 312.606 38.322 
+Q 312.606 32.166 306.45 32.166 
+L 36.27 32.166 
+Q 30.114 32.166 30.114 38.322 
+L 30.114 84.15 
+Q 30.114 90.306 36.27 90.306 
+z
+" clip-path="url(#p0427992593)" style="fill: #f2f6f8; stroke: #b3c3cb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 395.37 90.306 
+L 665.55 90.306 
+Q 671.706 90.306 671.706 84.15 
+L 671.706 38.322 
+Q 671.706 32.166 665.55 32.166 
+L 395.37 32.166 
+Q 389.214 32.166 389.214 38.322 
+L 389.214 84.15 
+Q 389.214 90.306 395.37 90.306 
+z
+" clip-path="url(#p0427992593)" style="fill: #f2f6f8; stroke: #b3c3cb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 316.995807 61.236 
+Q 351.249345 61.236 384.328947 61.236 
+" clip-path="url(#p0427992593)" style="fill: none; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 380.328947 59.236 
+L 384.328947 61.236 
+L 380.328947 63.236 
+z
+" clip-path="url(#p0427992593)" style="fill: #315d78; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 159.39 192.222 
+L 333.81 192.222 
+Q 339.966 192.222 339.966 186.066 
+L 339.966 142.29 
+Q 339.966 136.134 333.81 136.134 
+L 159.39 136.134 
+Q 153.234 136.134 153.234 142.29 
+L 153.234 186.066 
+Q 153.234 192.222 159.39 192.222 
+z
+" clip-path="url(#p0427992593)" style="fill: #f2f6f8; stroke: #b3c3cb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 378.27 192.222 
+L 552.69 192.222 
+Q 558.846 192.222 558.846 186.066 
+L 558.846 142.29 
+Q 558.846 136.134 552.69 136.134 
+L 378.27 136.134 
+Q 372.114 136.134 372.114 142.29 
+L 372.114 186.066 
+Q 372.114 192.222 378.27 192.222 
+z
+" clip-path="url(#p0427992593)" style="fill: #f2f6f8; stroke: #b3c3cb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 528.806151 91.779581 
+Q 497.968279 112.879178 468.099265 133.315872 
+" clip-path="url(#p0427992593)" style="fill: none; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 472.529861 132.70775 
+L 468.099265 133.315872 
+L 470.271126 129.406521 
+z
+" clip-path="url(#p0427992593)" style="fill: #315d78; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 405.414632 91.180549 
+Q 326.970585 112.877838 249.657991 134.262173 
+" clip-path="url(#p0427992593)" style="fill: none; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 254.046407 135.123451 
+L 249.657991 134.262173 
+L 252.980063 131.268206 
+z
+" clip-path="url(#p0427992593)" style="fill: #315d78; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 248.31 269.514 
+L 463.77 269.514 
+Q 469.926 269.514 469.926 263.358 
+L 469.926 218.214 
+Q 469.926 212.058 463.77 212.058 
+L 248.31 212.058 
+Q 242.154 212.058 242.154 218.214 
+L 242.154 263.358 
+Q 242.154 269.514 248.31 269.514 
+z
+" clip-path="url(#p0427992593)" style="fill: #f2f6f8; stroke: #b3c3cb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 248.474279 193.257226 
+Q 271.565979 201.797992 293.55664 209.931524 
+" clip-path="url(#p0427992593)" style="fill: none; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 290.498817 206.668134 
+L 293.55664 209.931524 
+L 289.111234 210.419748 
+z
+" clip-path="url(#p0427992593)" style="fill: #315d78; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 463.598583 193.250463 
+Q 440.169753 201.79882 417.843745 209.944796 
+" clip-path="url(#p0427992593)" style="fill: none; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 422.286958 210.452591 
+L 417.843745 209.944796 
+L 420.91591 206.694903 
+z
+" clip-path="url(#p0427992593)" style="fill: #315d78; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 31.482 382.374 
+L 218.898 382.374 
+Q 225.054 382.374 225.054 376.218 
+L 225.054 317.394 
+Q 225.054 311.238 218.898 311.238 
+L 31.482 311.238 
+Q 25.326 311.238 25.326 317.394 
+L 25.326 376.218 
+Q 25.326 382.374 31.482 382.374 
+z
+" clip-path="url(#p0427992593)" style="fill: #f2f6f8; stroke: #b3c3cb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 261.99 382.374 
+L 449.406 382.374 
+Q 455.562 382.374 455.562 376.218 
+L 455.562 317.394 
+Q 455.562 311.238 449.406 311.238 
+L 261.99 311.238 
+Q 255.834 311.238 255.834 317.394 
+L 255.834 376.218 
+Q 255.834 382.374 261.99 382.374 
+z
+" clip-path="url(#p0427992593)" style="fill: #f2f6f8; stroke: #b3c3cb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 490.446 382.374 
+L 680.598 382.374 
+Q 686.754 382.374 686.754 376.218 
+L 686.754 317.394 
+Q 686.754 311.238 680.598 311.238 
+L 490.446 311.238 
+Q 484.29 311.238 484.29 317.394 
+L 484.29 376.218 
+Q 484.29 382.374 490.446 382.374 
+z
+" clip-path="url(#p0427992593)" style="fill: #f2f6f8; stroke: #b3c3cb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 354.06801 270.188555 
+Q 240.442585 289.350239 127.974751 308.316708 
+" clip-path="url(#p0427992593)" style="fill: none; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 132.25164 309.623697 
+L 127.974751 308.316708 
+L 131.586475 305.67939 
+z
+" clip-path="url(#p0427992593)" style="fill: #315d78; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 356.04 271.859656 
+Q 356.04 289.351824 356.04 305.670056 
+" clip-path="url(#p0427992593)" style="fill: none; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 358.04 301.670056 
+L 356.04 305.670056 
+L 354.04 301.670056 
+z
+" clip-path="url(#p0427992593)" style="fill: #315d78; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 358.009568 270.192124 
+Q 470.266122 289.34968 581.365471 308.309748 
+" clip-path="url(#p0427992593)" style="fill: none; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 577.758931 305.665345 
+L 581.365471 308.309748 
+L 577.086024 309.608339 
+z
+" clip-path="url(#p0427992593)" style="fill: #315d78; stroke: #315d78; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 356.04 213.084 
+L 356.04 213.768 
+" clip-path="url(#p0427992593)" style="fill: none; stroke: #315d78; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #21394a" x="171.36" y="55.021295" transform="rotate(-0 171.36 55.021295)">3,965 selected publications</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56636b" x="171.36" y="75.78286" transform="rotate(-0 171.36 75.78286)">OpenAlex · 2018–2024 · China/US affiliation</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #21394a" x="530.46" y="54.982232" transform="rotate(-0 530.46 54.982232)">3,945 analytical publications</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56636b" x="530.46" y="75.78286" transform="rotate(-0 530.46 75.78286)">Mapped candidate-author identities</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #9b543c" x="351.252" y="44.136" transform="rotate(-0 351.252 44.136)">20 excluded</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56636b" x="351.252" y="83.808" transform="rotate(-0 351.252 83.808)">No usable author IDs</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #21394a" x="246.6" y="158.291615" transform="rotate(-0 246.6 158.291615)">36,545 author–paper links</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56636b" x="246.6" y="178.27342" transform="rotate(-0 246.6 178.27342)">Distinct mapped relations</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #21394a" x="465.48" y="158.291615" transform="rotate(-0 465.48 158.291615)">26,781 candidate authors</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56636b" x="465.48" y="178.27342" transform="rotate(-0 465.48 178.27342)">Identity-resolved entities</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #21394a" x="356.04" y="234.641672" transform="rotate(-0 356.04 234.641672)">33,051 active author–years</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56636b" x="356.04" y="255.18238" transform="rotate(-0 356.04 255.18238)">Authors observed on ≥1 sampled paper</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #21394a" x="125.19" y="338.373966" transform="rotate(-0 125.19 338.373966)">RQ1 · Credit concentration</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56636b" x="125.19" y="364.21198" transform="rotate(-0 125.19 364.21198)">Equal fractional vs harmonic</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #21394a" x="355.698" y="338.299747" transform="rotate(-0 355.698 338.299747)">RQ2 · Partner groups</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56636b" x="355.698" y="364.21198" transform="rotate(-0 355.698 364.21198)">6,115 eligible author–years</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #21394a" x="585.522" y="338.373966" transform="rotate(-0 585.522 338.373966)">RQ3 · NIH-linked comparison</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56636b" x="585.522" y="364.21198" transform="rotate(-0 585.522 364.21198)">4,579 linked / 28,472 no observed link</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56636b" x="356.04" y="408.708" transform="rotate(-0 356.04 408.708)">Counts refer to this selected publication sample; author–year records are not independent researchers.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0427992593">
+   <rect x="7.2" y="7.2" width="697.68" height="410.4"/>
+  </clipPath>
+ </defs>
+</svg>

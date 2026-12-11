@@ -1,0 +1,4 @@
+left,right,unit,count,publications,denominator
+PubMed_GrantList,Crossref_funding_acknowledgement,merged_link_record,6,2,1305
+PubMed_GrantList,NIH_RePORTER_publication_link,merged_link_record,0,0,1305
+Crossref_funding_acknowledgement,NIH_RePORTER_publication_link,merged_link_record,55,13,1305

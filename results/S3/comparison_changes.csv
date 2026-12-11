@@ -1,0 +1,13 @@
+window,condition,metric,retained_rows_change,retained_e_change,retained_u_change,layers_change,difference_change,ordering_reversal
+same_year,coarse,paper_count,0,0,0,0,0.0,False
+same_year,coarse,degree,0,0,0,0,0.0,False
+same_year,coarse,rank_score,0,0,0,0,0.0,False
+same_year,one_fine,paper_count,0,0,0,0,0.0,False
+same_year,one_fine,degree,0,0,0,0,0.0,False
+same_year,one_fine,rank_score,0,0,0,0,0.0,False
+within_1_year,coarse,paper_count,0,0,0,0,0.0,False
+within_1_year,coarse,degree,0,0,0,0,0.0,False
+within_1_year,coarse,rank_score,0,0,0,0,0.0,False
+within_1_year,one_fine,paper_count,0,0,0,0,0.0,False
+within_1_year,one_fine,degree,0,0,0,0,0.0,False
+within_1_year,one_fine,rank_score,0,0,0,0,0.0,False

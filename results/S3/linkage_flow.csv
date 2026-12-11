@@ -1,0 +1,27 @@
+stage,unit,count,denominator,fraction,denominator_description,branch
+final_publications,publication,3945,3945,1.0,final selected publications,sample
+merged_evidence_links,merged_link_record,1305,1305,1.0,delivered merged links in final sample,evidence
+exact_core_scope,publication_project_pair,1271,1305,0.9739463601532568,merged link records; exact scope subset,evidence
+has_project_fiscal_year_rows,publication_project_pair,1021,1271,0.8033044846577498,exact-core publication-project pairs,evidence
+project_year_expansion,publication_project_year,4681,4681,1.0,available joined publication-project-year rows,fiscal_year
+complete_parent_amount,publication_project_year,4665,4681,0.9965819269386883,available joined publication-project-year rows,fiscal_year
+complete_amount_pairs,publication_project_pair,1017,1021,0.9960822722820764,pairs with any project-year rows,amount
+all_project_year_facts,project_fiscal_year,3108,3108,1.0,deduplicated joined project-year facts,facts
+complete_project_year_facts,project_fiscal_year,3092,3108,0.9948519948519948,deduplicated joined project-year facts,facts
+fixed_author_publication_pairs,author_publication_pair,36545,36545,1.0,fixed deduplicated author-publication pairs,sample
+same_year_formal_rows,publication_project_year,804,4665,0.17234726688102894,formal eligible project-year expanded rows,same_year
+same_year_formal_pairs,publication_project_pair,804,1017,0.7905604719764012,formal eligible publication-project pairs,same_year
+same_year_formal_publications,publication,345,3945,0.08745247148288973,all final publications,same_year
+same_year_formal_author_years,author_year,4489,33051,0.13582039877764668,all active author-years,same_year
+same_year_diagnostic_rows,publication_project_year,808,4681,0.17261268959624013,diagnostic eligible project-year expanded rows,same_year
+same_year_diagnostic_pairs,publication_project_pair,808,1021,0.791380999020568,diagnostic eligible publication-project pairs,same_year
+same_year_diagnostic_publications,publication,345,3945,0.08745247148288973,all final publications,same_year
+same_year_diagnostic_author_years,author_year,4489,33051,0.13582039877764668,all active author-years,same_year
+within_1_year_formal_rows,publication_project_year,2137,4665,0.45809217577706324,formal eligible project-year expanded rows,within_1_year
+within_1_year_formal_pairs,publication_project_pair,918,1017,0.9026548672566371,formal eligible publication-project pairs,within_1_year
+within_1_year_formal_publications,publication,357,3945,0.09049429657794676,all final publications,within_1_year
+within_1_year_formal_author_years,author_year,4579,33051,0.13854346313273425,all active author-years,within_1_year
+within_1_year_diagnostic_rows,publication_project_year,2145,4681,0.45823541978209786,diagnostic eligible project-year expanded rows,within_1_year
+within_1_year_diagnostic_pairs,publication_project_pair,922,1021,0.9030362389813908,diagnostic eligible publication-project pairs,within_1_year
+within_1_year_diagnostic_publications,publication,357,3945,0.09049429657794676,all final publications,within_1_year
+within_1_year_diagnostic_author_years,author_year,4579,33051,0.13854346313273425,all active author-years,within_1_year

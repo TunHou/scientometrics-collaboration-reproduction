@@ -1,0 +1,6 @@
+table	title	archived_results	entry
+S1	Publication-credit measurement sensitivity	results/S1/	scripts/credit_allocation_sensitivity.py
+S2	Fixed-sample standardization	results/S2/	scripts/fixed_sample_standardization.py
+S3	NIH publication–project linkage coverage and selection	results/S3/	scripts/nih_linkage_coverage_audit.py
+S4	Year omission and risk-author exclusion	results/main/leave_one_year_out.csv; results/main/risk_exclusion.csv	scripts/final_sample_sensitivity.py; scripts/risk_author_sensitivity.py
+S5	Dependence and statistical inference feasibility	results/S5/	scripts/final_inference_closure_audit.py (trace only; frozen inputs required)

@@ -1,0 +1,77 @@
+[
+  {
+    "figure": "Fig1",
+    "final_matches_original_pdf_bytes": true,
+    "render_equal_144dpi": true,
+    "different_pixels_percent": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "submitted_render_size": [
+      1425,
+      850
+    ],
+    "regenerated_render_size": [
+      1425,
+      850
+    ]
+  },
+  {
+    "figure": "Fig2",
+    "final_matches_original_pdf_bytes": true,
+    "render_equal_144dpi": true,
+    "different_pixels_percent": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "submitted_render_size": [
+      1040,
+      516
+    ],
+    "regenerated_render_size": [
+      1040,
+      516
+    ]
+  },
+  {
+    "figure": "Fig3",
+    "final_matches_original_pdf_bytes": true,
+    "render_equal_144dpi": true,
+    "different_pixels_percent": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "submitted_render_size": [
+      1655,
+      1143
+    ],
+    "regenerated_render_size": [
+      1655,
+      1143
+    ]
+  },
+  {
+    "figure": "Fig4",
+    "final_matches_original_pdf_bytes": true,
+    "render_equal_144dpi": true,
+    "different_pixels_percent": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "submitted_render_size": [
+      1664,
+      1115
+    ],
+    "regenerated_render_size": [
+      1664,
+      1115
+    ]
+  },
+  {
+    "figure": "FigS1",
+    "final_matches_original_pdf_bytes": true,
+    "render_equal_144dpi": true,
+    "different_pixels_percent": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "submitted_render_size": [
+      1040,
+      555
+    ],
+    "regenerated_render_size": [
+      1040,
+      555
+    ]
+  }
+]

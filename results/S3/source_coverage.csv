@@ -1,0 +1,5 @@
+source,unit,records,publications,normalized_pairs,raw_evidence_rows,within_source_duplicate_rows,distinct_saved_raw_identifier_strings,denominator,coverage_fraction,status,saved_evidence_row_count_sum
+PubMed_GrantList,merged_link_record,1109,384,1107,,,802.0,1305,0.849808429118774,raw_source_counts_unresolved,
+Crossref_funding_acknowledgement,merged_link_record,96,19,91,,,91.0,1305,0.0735632183908046,raw_source_counts_unresolved,
+NIH_RePORTER_publication_link,merged_link_record,161,28,161,,,135.0,1305,0.12337164750957855,raw_source_counts_unresolved,
+all_merged_links,merged_link_record,1305,412,1298,,,,1305,1.0,saved_aggregate_not_raw_reverified,1399.0
