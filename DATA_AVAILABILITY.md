@@ -1,6 +1,6 @@
 # Data availability and redistribution
 
-The private candidate contains frozen aggregate statistics, final figures, plotting inputs, and code. Row-level analytical inputs and collaborator archives are held separately. See the [input inventory](data/README.md) for dependencies of the recorded replay. Data access arrangements remain pending author and rights-holder confirmation.
+The reproduction package contains frozen aggregate statistics, final figures, plotting inputs, and code. Restricted historical inputs, including row-level analysis data, author identity crosswalks and collaborator archives, are held separately. See the [input inventory](data/README.md) for the dependencies of the recorded replay. No external access route for these historical inputs has been confirmed.
 
 ## Source records
 
@@ -11,13 +11,13 @@ The private candidate contains frozen aggregate statistics, final figures, plott
 | Crossref | Most bibliographic facts are reusable and Crossref-generated data are CC0. Abstracts can retain publisher or author copyright. [Crossref metadata licensing](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/) | Cite the extraction and keep any abstract or linked full text outside the redistribution scope unless separately cleared. |
 | NIH RePORTER | ExPORTER supplies downloadable project and linkage files. NIH distinguishes public-domain government material from third-party material. [ExPORTER](https://reporter.nih.gov/exporter) · [RePORTER API access guidance](https://api.reporter.nih.gov/) · [NIH copyright guidance](https://www.nih.gov/about-nih/frequently-asked-questions) | Cite the specific fiscal-year releases and dates. Verify field-level rights and notices before packaging records, particularly submitted text and identifying fields. |
 
-## Study materials
+## Licences and third-party materials
 
-| Material | Recommended handling |
-| --- | --- |
-| Derived aggregate results and plot inputs | Approve file by file before public redistribution. Review small cells, residual identifiers, and source-derived content. Consider CC BY 4.0 for cleared author-owned results and artwork after rights-holder approval. |
-| Author disambiguation, crosswalks and author-year records | Keep outside the repository. Obtain separate approval covering reidentification risk, linkage, purpose, and any access model. |
-| Collaborator deliveries | Keep source archives and transitive row-level extracts outside the repository. Obtain written clearance from the contributor and any upstream rights holders before redistribution. |
-| Analysis, verification, and plotting code | Consider BSD-3-Clause for author-owned code once ownership and contributor consent are confirmed. Inventory third-party components and preserve their notices. Select terms for code independently of data and artwork. |
+Copyright © 2026 Dunhou Li, Guoqing Yin, Yunhe Zhou, Jing Lin, Fan Yang, and Fei Chen, to the extent of their respective rights.
 
-License selection and public access remain pending author approval.
+- **Software.** The [BSD 3-Clause License](LICENSE) applies to author-owned source code in `scripts/`, `tests/` and `figures/final_archive/scripts/`, including the original plotting scripts.
+- **Results and figures.** The authors license their 25 aggregate tables in `results/`, plotting inputs in `figures/source/` and `figures/final_archive/source/`, and artwork in `figures/final_archive/final/` under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). This grant covers only rights the authors hold. When reusing these materials, credit the authors, identify the work and version, link to the licence and indicate any changes.
+- **Third-party exceptions.** Third-party data, code, fonts and other materials remain under their original terms. Retain applicable copyright notices, citations and licence information. The PDFs embed DejaVu Sans font subsets. The [original font notices](LICENSE_DEJAVU.txt) accompany this release. Figures 2–4 retain the original C2PA content credentials. Neither author licence covers third-party credentials or grants rights to third-party source records.
+- **Other materials.** The release includes the manuscript captions and provenance records for reference. The two grants above are limited to the specified materials. The historical row-level inputs and collaborator deliveries remain outside the release.
+
+The package supports aggregate verification and figure regeneration. Full analytical replay requires authorised historical inputs and, for the S5 audit, the original audit environment. Current database downloads cannot replace the historical inputs or independently reconstruct the complete upstream workflow.

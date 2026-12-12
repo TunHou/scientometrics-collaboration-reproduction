@@ -1,12 +1,12 @@
 # Reproduction guide
 
-## Checkout verification
+## Aggregate and archive verification
 
 Use CPython 3.13 and the commands in the [README](README.md). The package checks verify coverage and SHA-256, frozen Git blob identity, archived key values and S2 reweighting, and the original figure and source checksums. Use an external virtual environment and keep inputs, logs, and replay outputs outside the checkout.
 
 ## Figure regeneration
 
-The final PDFs passed independent pixel comparison in the accepted environment. Copy [the complete figure archive](figures/final_archive/) to a separate working directory. From the copy, run:
+The final PDFs passed independent pixel comparison in the accepted environment. Regeneration uses the bundled plotting code and plotting data. Copy [the complete figure archive](figures/final_archive/) to a separate working directory. From the copy, run:
 
 ```sh
 python -B scripts/make_fig1.py
@@ -19,7 +19,7 @@ The scripts use the pinned Matplotlib and DejaVu Sans and write to `regenerated/
 
 ## Replay using authorised frozen inputs
 
-In a separate working directory, copy the analysis scripts and tests and stage authorised, checksum-verified inputs according to the [input inventory](data/README.md). Use fresh output directories. Substitute the approved local research archive for the example ZIP.
+The historical inputs for full analytical replay are outside this repository. In a separate working directory, copy the analysis scripts and tests and stage authorised, checksum-verified inputs according to the [input inventory](data/README.md). Use fresh output directories. Substitute the approved local research archive for the example ZIP.
 
 ```sh
 python -B scripts/final_sample_sensitivity.py --archive permitted-inputs/research.zip --score-input work/RAW_ABSOLUTE_SCORES_20261005/author_paper_scores.parquet --output-dir replay/main

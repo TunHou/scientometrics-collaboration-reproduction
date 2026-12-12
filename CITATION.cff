@@ -1,4 +1,20 @@
-# Provisional metadata. The required authors field awaits confirmed manuscript authorship.
 cff-version: 1.2.0
-message: "Please cite the manuscript and identify the Git commit used."
+type: software
+version: "1.0.0"
+license: BSD-3-Clause
+repository-code: "https://github.com/TunHou/scientometrics-collaboration-reproduction"
+message: "Please cite the accompanying manuscript and identify the Git commit or release used."
 title: "Counting rules and comparison populations in collaboration comparisons: evidence from cancer immunotherapy research"
+authors:
+  - given-names: Dunhou
+    family-names: Li
+  - given-names: Guoqing
+    family-names: Yin
+  - given-names: Yunhe
+    family-names: Zhou
+  - given-names: Jing
+    family-names: Lin
+  - given-names: Fan
+    family-names: Yang
+  - given-names: Fei
+    family-names: Chen

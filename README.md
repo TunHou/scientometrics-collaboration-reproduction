@@ -2,7 +2,7 @@
 
 ## Research overview
 
-This repository accompanies a manuscript prepared for *Scientometrics*. The study uses a sample of cancer immunotherapy and biomarker publications from 2018–2024 to examine how publication-credit rules and comparison populations affect descriptive contrasts in collaboration research.
+This public repository accompanies a manuscript prepared for *Scientometrics*. The study uses a sample of cancer immunotherapy and biomarker publications from 2018–2024 to examine how publication-credit rules and comparison populations affect descriptive contrasts in collaboration research.
 
 ## Research questions
 
@@ -25,7 +25,7 @@ This repository accompanies a manuscript prepared for *Scientometrics*. The stud
 
 ## Data sources
 
-The study used bibliographic and project information from OpenAlex, PubMed, Crossref, and NIH RePORTER, together with historical study inputs and collaborator deliveries. This candidate includes aggregate results and plotting data. See [data availability](DATA_AVAILABILITY.md) for the input and redistribution boundaries.
+The study used bibliographic and project information from OpenAlex, PubMed, Crossref, and NIH RePORTER, together with historical study inputs and collaborator deliveries. This package includes aggregate results and plotting data. See [data availability](DATA_AVAILABILITY.md) for the input and redistribution boundaries.
 
 ## Installation
 
@@ -60,8 +60,12 @@ The accepted study-side replay ran all six entry points and matched all 25 archi
 
 ## Reproducibility limitations
 
-Aggregate verification and figure regeneration are available from this checkout. Full analysis replay requires the frozen analysis inputs and, for S5, the historical audit environment. The historical sampling frame, joint inclusion probabilities, and elements of upstream NIH record processing are insufficiently documented for independent reconstruction. Current provider downloads cannot substitute for the historical inputs.
+Aggregate verification and figure regeneration can be run from this checkout. The frozen row-level inputs are held separately. Full analysis replay requires authorised historical inputs and, for S5, the historical audit environment. The historical sampling frame, joint inclusion probabilities, and elements of upstream NIH record processing are insufficiently documented for independent reconstruction. Current provider downloads cannot substitute for the historical inputs.
+
+## Licences and attribution
+
+The authors license their analysis, testing and plotting code under the [BSD 3-Clause License](LICENSE). Their aggregate results, plotting data and figures are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent that they hold the relevant rights. Third-party components retain their original terms. See the [scope and exceptions](DATA_AVAILABILITY.md#licences-and-third-party-materials) and [DejaVu font notices](LICENSE_DEJAVU.txt).
 
 ## Citation information
 
-See [CITATION.cff](CITATION.cff) for provisional citation metadata. Refer to the manuscript title and the Git commit of the materials used. Author metadata is pending confirmation.
+See [CITATION.cff](CITATION.cff) for the manuscript title and author order. Cite version `v1.0.0` or the Git commit used. The licence field in the citation file describes the software.
