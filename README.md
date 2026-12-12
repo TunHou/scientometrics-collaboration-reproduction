@@ -4,6 +4,8 @@
 
 This public repository accompanies a manuscript prepared for *Scientometrics*. The study uses a sample of cancer immunotherapy and biomarker publications from 2018–2024 to examine how publication-credit rules and comparison populations affect descriptive contrasts in collaboration research.
 
+Version **v1.1.0** adds [Table S6](results/S6/) on minimum within-stratum group sizes, [Table S7](results/S7/) comparing three counting rules, and [Fig. S2](figures/S2/README.md). See the [release inventory](PUBLIC_RELEASE_INVENTORY.md) for included and withheld materials.
+
 ## Research questions
 
 1. How does annual credit concentration vary between harmonic and equal fractional counting?
@@ -17,7 +19,7 @@ This public repository accompanies a manuscript prepared for *Scientometrics*. T
 | [config/](config/) | Expected key values, frozen Git blob identities, and supplement mapping |
 | [data/](data/) | Frozen input inventory and access constraints |
 | [scripts/](scripts/) | Analysis entry points and archive verification |
-| [results/](results/) | 25 frozen aggregate tables for the main analysis and supplements |
+| [results/](results/) | 25 original tables plus S6 and S7 aggregate results and validation records |
 | [figures/](figures/) | Final artwork, plotting inputs, scripts, captions, and delivery evidence |
 | [tests/](tests/) | Package verification and analysis tests on synthetic inputs |
 | [PROVENANCE.tsv](PROVENANCE.tsv) | File-level origin and SHA-256 records |
@@ -38,25 +40,33 @@ python -m pip check
 
 ## Reproduction instructions
 
-Run the following checks from a clean checkout. The four acceptance commands require only the Python standard library.
+Run the following checks from a clean checkout. The four original acceptance commands use the Python standard library. Install the pinned requirements for the extension checks and tests.
 
 ```sh
 python -B scripts/acceptance.py package
 python -B scripts/acceptance.py archive
 python -B scripts/acceptance.py numbers
 python -B scripts/acceptance.py figures
+python -B scripts/stage6/verify.py
 python -B -m pytest -p no:cacheprovider -q
 ```
 
-See [REPRODUCE.md](REPRODUCE.md) for figure rendering in a separate directory and the six replay entry points that require authorised frozen inputs.
+To extract S7 from the frozen comparison and regenerate Fig. S2, use new paths outside the checkout.
+
+```sh
+python -B scripts/stage6/verify.py --extract ../S7.csv
+python -B scripts/stage6/render.py ../FigS2-render
+```
+
+See [REPRODUCE.md](REPRODUCE.md) for the original six entry points and the S6 replay requiring authorised historical inputs.
 
 ## Figure and table mapping
 
-The [figure map](figures/README.md) identifies the final files, plotting inputs, and underlying comparisons for Figs. 1–4 and Fig. S1. The main tables are under [results/main/](results/main/). The [supplement map](config/supplement.tsv) identifies tables S1–S5 and their analysis entry points.
+The [figure map](figures/README.md) identifies the final files, plotting inputs, and underlying comparisons for Figs. 1–4 and Fig. S1. The main tables are under [results/main/](results/main/). The [supplement map](config/supplement.tsv) identifies tables S1–S5 and their analysis entry points. The [S6–S7 map](config/stage6_supplement.tsv) extends it. Fig. S2 plots S6 using the [original rendering script](figures/S2/plot_figS2.py) in an external directory.
 
 ## Validation results
 
-The accepted study-side replay ran all six entry points and matched all 25 archived aggregate tables with zero numeric difference. The accepted test suite passed 63 tests. Independent rendering of the five final PDFs produced zero differing RGB pixels at 144 dpi in the recorded environment. [VALIDATION.md](VALIDATION.md) records the scope and limitations of these checks.
+For v1.0.0, the accepted study-side replay ran all six entry points and matched all 25 archived aggregate tables with zero numeric difference. The original test suite passed 63 tests. Independent rendering of the original five PDFs produced zero differing RGB pixels at 144 dpi in the recorded environment. [VALIDATION.md](VALIDATION.md) records the scope and limitations of these checks.
 
 ## Reproducibility limitations
 
@@ -68,4 +78,4 @@ The authors license their analysis, testing and plotting code under the [BSD 3-C
 
 ## Citation information
 
-See [CITATION.cff](CITATION.cff) for the manuscript title and author order. Cite version `v1.0.0` or the Git commit used. The licence field in the citation file describes the software.
+See [CITATION.cff](CITATION.cff) for the manuscript title and author order. Cite version `v1.1.0` or the Git commit used. The licence field in the citation file describes the software.

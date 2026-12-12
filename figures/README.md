@@ -10,4 +10,4 @@ The paths in the table refer to the [final figure archive](final_archive/). The 
 | Fig. 4 | [PDF](final_archive/final/Fig4.pdf) · [SVG](final_archive/final/Fig4.svg) | plot_fig4_v2.py | `source/fig4_source_data.csv` and 12 embedded means. Cross-checked against the NIH ±1-year comparison. The first row of panel d corresponds to the weighted credit contrast in panel c. |
 | Fig. S1 | [PDF](final_archive/final/FigS1.pdf) · [SVG](final_archive/final/FigS1.svg) | plot_fig2_redesign.py | `source/annual_credit_schemes.csv`, annual B−C and D−A contrasts. Top-decile share differences are in percentage points. |
 
-The [outer source files](source/) are the frozen reconciliation extracts. See the [supplement map](../config/supplement.tsv) for S1–S5 tables.
+The [outer source files](source/) are the frozen reconciliation extracts. See the [supplement map](../config/supplement.tsv) for S1–S5 tables. [Fig. S2](S2/README.md) uses the S6 threshold and fixed-sample summaries. Its separate directory preserves the original five-figure archive.

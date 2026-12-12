@@ -1,0 +1,32 @@
+{
+  "atol": 1e-12,
+  "main_max_errors": {
+    "input_rows": 0.0,
+    "retained_rows": 0.0,
+    "retained_fraction": 0.0,
+    "retained_unique_authors": 0.0,
+    "retained_mixed": 0.0,
+    "retained_new_only": 0.0,
+    "retained_strata": 0.0,
+    "original_direct_mixed_mean": 0.0,
+    "original_direct_new_only_mean": 0.0,
+    "retained_direct_mixed_mean": 0.0,
+    "retained_direct_new_only_mean": 0.0,
+    "standardized_mixed_mean": 0.0,
+    "standardized_new_only_mean": 2.7755575615628914e-17,
+    "standardized_difference": 2.7755575615628914e-17,
+    "positive_strata": 0.0
+  },
+  "fixed_max_error": 0.0,
+  "initial_support_counts_checked": 15,
+  "baseline_flow_matched": true,
+  "same_keys_labels_scores_verified": true,
+  "record_weights_checked": true,
+  "integrity_before_and_after": {
+    "inventory_records": 64,
+    "release_files": 88,
+    "panel_sha256": "67023ceeab13bb4c4a63f75fb7c0fc249b0266a08cf30927fe66f01a585473fb",
+    "release": "f37cdde4c7576b980819e650285dd578816dd9fe",
+    "main_sha256": "1317bb769d00d426c204a5388466a2d21c53f472b3ba45c8a475f6ee5a360021"
+  }
+}

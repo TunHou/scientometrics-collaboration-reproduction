@@ -1,0 +1,3 @@
+table	title	archived_results	entry
+S6	Minimum within-stratum group size	results/S6/	scripts/stage6/run.py
+S7	Comparisons across counting rules	results/S7/	scripts/stage6/verify.py

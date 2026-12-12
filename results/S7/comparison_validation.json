@@ -1,0 +1,12 @@
+{
+  "source_commit": "f37cdde4c7576b980819e650285dd578816dd9fe",
+  "source_sha256": "1317bb769d00d426c204a5388466a2d21c53f472b3ba45c8a475f6ee5a360021",
+  "reference_max_error": {
+    "RQ2": 4.1698387798216885e-11,
+    "RQ3": 4.5669697190664493e-11
+  },
+  "rounded_reference_tolerance": 5e-11,
+  "archive_atol": 1e-12,
+  "evidence": "final_sample_sensitivity.compare_case passes one sample and keys per scenario. paper_closure_checks.summarize fixes exposure, support, rows and weights before its metric loop.",
+  "scope": "Source code and frozen aggregate verification. No new row-level RQ3 replay."
+}

@@ -40,3 +40,14 @@ The checks below ran from a fresh Git clone on Windows using an external CPython
 | Tracked-file inventory, text pattern scan, aggregate header review, pypdf and SVG XML inspection | All files are regular Git entries. The scan found no common credential patterns, personal paths or direct identifier fields in the aggregate CSVs. Original tracing scripts contain generic `/mnt/data` paths. PDFs showed no author field, annotations, form or action indicators in the inspected locations. SVG checks found no scripts or external element references. C2PA attachments were retained byte for byte. |
 
 The scientific replay and historical upstream processing were outside this release checkout run.
+
+## v1.1.0 release verification
+
+The public checks ran in a clean export using an external CPython 3.13.14 environment on Windows. All 76 public tests passed (63 existing and 13 new), with two existing pandas FutureWarnings and no skips. The original 11 internal Stage 6 tests also passed separately. They depend in part on withheld diagnostics. The earlier academic review recorded a subset of nine tests.
+
+- The 25 original result tables, scientific scripts, earlier tests, configurations, plotting inputs and five original figure archives matched v1.0.0 byte for byte. The original acceptance commands verified 29 frozen Git blobs, 43 key values and 25 original figure delivery files.
+- Public checks covered all 20 scenario rows, 20 fixed-sample rows, six primary S7 rows and 40 plotting rows. The threshold-20 results matched the archived main and S2 values within 1e-12. At 30 the exact-size and fixed-sample contrasts were undefined. S7 was re-extracted from the archive. Ten-decimal references use a rounding tolerance of 5e-11.
+- Independent comparison with the frozen supplementary source matched 160 S6 cells and 42 S7 cells at printed precision. All six archived PDFs matched the manuscript project byte for byte.
+- Fig. S2 SHA-256 is `828c671a7afd3648ae0bf357452fe4fab26612d114352fe79294c582e0a1d436`. Its original script ran in a new external directory with NumPy 2.5.2, pandas 2.3.3, Matplotlib 3.10.8, Agg and DejaVu Sans. Poppler 26.11.0 rendered the archived and regenerated PDFs at 144 dpi. Pillow 12.3.0 and NumPy found zero differing RGB pixels across 1040 × 905 pixels. Rendering equality is specific to this environment.
+
+The S6 baseline JSON records the earlier study-side analysis. In that record, `release_files` counts entries in the v1.0.0 manifest. This release check used aggregate outputs and tested the replay adapter separately. Historical row-level replay and regeneration of Figs. 1–4 and S1 were outside this run.
